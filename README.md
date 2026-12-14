@@ -11,6 +11,8 @@ Summary: Useful package for creating Markdown files while executing python code.
 
 Development: https://github.com/didix21/mdutils
 
+Documentation: http://mdutils.readthedocs.io/
+
 Current build status
 ====================
 

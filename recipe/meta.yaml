@@ -1,13 +1,13 @@
 {% set name = "mdutils" %}
-{% set version = "1.8.1" %}
+{% set version = "1.9.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/mdutils-{{ version }}.tar.gz
-  sha256: cdce6bde79822a7fea3c8fd6426cea0acfadd0f94ee3d3ebfa09aa38b561af35
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/mdutils-{{ version }}.tar.gz
+  sha256: dd0c0fa0d672fdbe772f8b9f31d98a719ca1a0f8e4805f2eddb8ac56be66a774
 
 build:
   noarch: python

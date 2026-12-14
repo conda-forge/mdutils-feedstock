@@ -1,0 +1,47 @@
+schema_version: 1
+
+context:
+  version: "1.9.0"
+
+package:
+  name: mdutils
+  version: ${{ version }}
+
+source:
+  url: https://files.pythonhosted.org/packages/source/m/mdutils/mdutils-${{ version }}.tar.gz
+  sha256: dd0c0fa0d672fdbe772f8b9f31d98a719ca1a0f8e4805f2eddb8ac56be66a774
+
+build:
+  number: 0
+  noarch: python
+  script: ${{ PYTHON }} -m pip install . -vv
+
+requirements:
+  host:
+    - python ${{ python_min }}.*
+    - setuptools
+    - poetry-core
+    - pip
+  run:
+    - python >=${{ python_min }}
+
+tests:
+  - python:
+      imports:
+        - mdutils
+      pip_check: true
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
+
+about:
+  summary: Useful package for creating Markdown files while executing python code.
+  license: MIT
+  license_file: LICENSE.txt
+  homepage: https://github.com/didix21/mdutils
+  repository: https://github.com/didix21/mdutils
+  documentation: http://mdutils.readthedocs.io
+
+extra:
+  recipe-maintainers:
+    - ocefpaf

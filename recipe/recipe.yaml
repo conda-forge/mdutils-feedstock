@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.9.1"
+  version: "1.9.2"
 
 package:
   name: mdutils
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/m/mdutils/mdutils-${{ version }}.tar.gz
-  sha256: 528302607a20098ee498bb90073dcabfe3288e9e8ecdd555e328eea449597c31
+  sha256: 95e12fb579b1a059730112ea1632f5b7471fcf0a4042def851358b4815079dd2
 
 build:
   number: 0
